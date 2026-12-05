@@ -253,8 +253,6 @@ main img {
   color: var(--purple); 
 }
 
-body   { 
-	background-color: rgb(214, 200, 242); 
-	color: rgb(104, 104, 160);
-}
+body   { background:
+  linear-gradient( rgb(226, 200, 232), rgb(136, 113, 147));
 }
