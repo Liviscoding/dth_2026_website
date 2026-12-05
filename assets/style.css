@@ -252,3 +252,9 @@ main img {
   margin: 0;
   color: var(--purple); 
 }
+
+body   { 
+	background-color: rgb(214, 200, 242); 
+	color: rgb(104, 104, 160);
+}
+}
