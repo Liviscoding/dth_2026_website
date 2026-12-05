@@ -32,3 +32,14 @@ While language translation options existed before, AI increases the speed and sc
 AI and the global treatment of it becomes its own instance. For example, if the European Union would create a new law within the EU AI Act that strictly forbids any AI model to create code that is used for hacking, then it could condemn this wave of hacking of people without technical skills. Nevertheless, this would most likely lead to the new problem of users searching loopholes of that rule and finding a way to get AI to write hacking code in another way. 
 
 Another problem that would arise would be the implementation of that law within AI companies. OpenAI and Anthropic as well as others are not known to have a mind as well as an agenda of their own. Additionally, how would the technical implementation of the law look like? Would the EU-users have a different AI model then? And what if users would use a VPN to access a different AI model? Or users from outside of the EU would hack European companies with AI hacking code generated elsewhere?
+
+### References
+
+- [Commission Europa](https://commission.europa.eu/news-and-media/news/new-eu-plan-address-risks-and-opportunities-advanced-ai-cybersecurity-2026-07-07_en )
+- [CPH Post 10.10.2026](https://cphpost.dk/2026-10-10/news/round-up/123456-password-used-in-massive-danish-cpr-data-breach/ )
+- [CPH Post 13.10.2026](https://cphpost.dk/2026-10-13/news/round-up/suspected-hacker-says-ai-created-program-used-in-danish-cpr-breach/)
+- [Cybernews](https://cybernews.com/security/denmark-cpr-data-breach-weak-password/)
+- [Forsknings-, Uddannelses- og Digitaliseringsministeriet](https://fudm.dk/aktuelt/pressemeddelelser/2026/oktober/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger/) 
+- [Nordic Defence Sector](https://nordicdefencesector.com/en/article/breach-exposes-cpr-data-on-88-million-people-in-denmark)
+- [Politiken 09.10.2026](https://politiken.dk/edition/news/art11015800/Hacker-shares-8.7-million-ID-information-with-Politiken-The-attack-method-shocks-experts) 
+- [Politiken 09.10.2026](https://politiken.dk/danmark/art11016363/»Oh-my-god«-Fynsk-virksomhed-havde-mindst-tre-profiler-med-adgangskoden-123456)
