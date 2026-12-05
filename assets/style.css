@@ -6,7 +6,7 @@
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
   --white: #ffffff;
-  --black: #000000;
+  --black: #312d2dd6;
   --blue: #4980bf;
   --light-blue: #b4c3d3;
   --green: #76a869;
@@ -186,12 +186,12 @@ footer {
 
 /* markdown cannot add classes, so the first paragraph after a headline gets the light style this way */
 main h2 + p {
-  font-weight: 200;
+  font-weight: 300;
 }
 
 /* the resets at the top remove link colours and bullets everywhere, so we give them back inside main */
 main a {
-  color: var(--purple);
+  color: var(--black);
   text-decoration: underline;
 }
 
@@ -227,13 +227,21 @@ main img {
   cursor: auto;
   transform: scale(1);
 }
+#page_one h1{ color: var(--purple); }
+
 #page_one h2 { color: var(--green); }
 
+#page_two h1{ color: var(--purple); }
+
 #page_two h2 { color: var(--red); }
+
+#page_three h1{ color: var(--purple); }
 
 #page_three h2 { color: var(--purple); }
 
 #page_three h3 { color: var(--blue); }
+
+#page_four h1{ color: var(--purple); }
 
 #page_four h2 { color: var(--yellow); }
 
