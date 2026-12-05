@@ -18,4 +18,4 @@ Being a student new to coding myself, I could see the possibility of misundersta
 - [Akamai: XZ Utils Backdoor](https://www.akamai.com/blog/security-research/critical-linux-backdoor-xz-utils-discovered-what-to-know ) 
 - [Refine Blog: open source advantages and disadvantages](https://refine.dev/blog/open-source-advantages-disadvantages/)
 
-![zurich xmas ](./assets/images/zurich.jpg)
+![hacking](./assets/images/hacking.jpg)
