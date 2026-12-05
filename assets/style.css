@@ -67,11 +67,11 @@ section {
 /* hero banner */
 
 #pageHero {
-  background-image: url("./images/skagen.jpg");
+  background-image: url("./images/sunset.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  height: 40vh;
+  height: 30vh;
 }
 
 #bannerShadow {
@@ -227,21 +227,21 @@ main img {
   cursor: auto;
   transform: scale(1);
 }
-#page_one h1{ color: var(--purple); }
+#page_one h1{ color: var(--white); }
 
 #page_one h2 { color: var(--green); }
 
-#page_two h1{ color: var(--purple); }
+#page_two h1{ color: var(--white); }
 
 #page_two h2 { color: var(--red); }
 
-#page_three h1{ color: var(--purple); }
+#page_three h1{ color: var(--white); }
 
 #page_three h2 { color: var(--purple); }
 
 #page_three h3 { color: var(--blue); }
 
-#page_four h1{ color: var(--purple); }
+#page_four h1{ color: var(--white); }
 
 #page_four h2 { color: var(--yellow); }
 
