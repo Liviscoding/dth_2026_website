@@ -13,7 +13,7 @@
   --purple: #a180c1;
   --red: #992835;
   --yellow: #a18e15;
-  --projectFont: Lexend, Arial, sans-serif;
+  --projectFont: Lexend, Times New Roman,serif;
 }
 
 /* individual element styles */
@@ -250,7 +250,7 @@ main img {
 #totalCount {
   align-self: center;
   margin: 0;
-  color: var(--purple); 
+  color: var(--white); 
 }
 
 body   { background:
