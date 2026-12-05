@@ -10,9 +10,9 @@
   --blue: #4980bf;
   --light-blue: #b4c3d3;
   --green: #76a869;
-  --purple: #9c83b3;
+  --purple: #a180c1;
   --red: #992835;
-  --yellow: #c1ab1a;
+  --yellow: #a18e15;
   --projectFont: Lexend, Arial, sans-serif;
 }
 
@@ -175,7 +175,7 @@ footer {
 }
 
 .redText {
-  color: var(--red);
+  color: var(--purple);
 }
 
 .lightText {
@@ -191,7 +191,7 @@ main h2 + p {
 
 /* the resets at the top remove link colours and bullets everywhere, so we give them back inside main */
 main a {
-  color: var(--blue);
+  color: var(--purple);
   text-decoration: underline;
 }
 
@@ -235,7 +235,12 @@ main img {
 
 #page_three h3 { color: var(--blue); }
 
+#page_four h2 { color: var(--yellow); }
+
+#page_four h3 { color: var(--purple); }
+
 #totalCount {
   align-self: center;
   margin: 0;
+  color: var(--purple); 
 }
