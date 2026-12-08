@@ -44,4 +44,3 @@ Another problem that would arise would be the implementation of that law within 
 - [Politiken 09.10.2026](https://politiken.dk/edition/news/art11015800/Hacker-shares-8.7-million-ID-information-with-Politiken-The-attack-method-shocks-experts) 
 - [Politiken 09.10.2026](https://politiken.dk/danmark/art11016363/»Oh-my-god«-Fynsk-virksomhed-havde-mindst-tre-profiler-med-adgangskoden-123456)
 
-![Danish coast](./assets/images/denmark.jpg)

@@ -21,4 +21,4 @@ From a municipality’s point of view, having access to code and similar applica
 - [Publiccode: Public Money, Public Code](https://publiccode.eu/) 
 - [Refine Blog: open source advantages and disadvantages](https://refine.dev/blog/open-source-advantages-disadvantages/)
 
-![sunset](./assets/images/sunset.jpg)
+

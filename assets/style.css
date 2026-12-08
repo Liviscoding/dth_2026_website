@@ -13,7 +13,7 @@
   --purple: #a180c1;
   --red: #992835;
   --yellow: #a18e15;
-  --projectFont: Lexend, Times New Roman,serif;
+  --projectFont: Times New Roman, Times New Roman,serif;
 }
 
 /* individual element styles */
@@ -255,4 +255,10 @@ main img {
 
 body   { background:
   linear-gradient( rgb(226, 200, 232), rgb(136, 113, 147));
+}
+
+.imageCredit {
+  font-size: 0.75rem; /* ca. 12px – deutlich kleiner als normaler Fließtext */
+  color: #666;        /* optional: etwas dezenteres Grau */
+  margin-top: 4px;
 }
