@@ -18,6 +18,7 @@ Finally, the people whose personal data has been obtained have been affected by 
 
 ### 2.2 Technologies & Laws
 The scam has been executed through the CPR Act, which allows private Danish companies to have legal and legitimate access to search for information on individuals in the CPR system. This only includes access to a specific framework of information that is relevant for these private companies. This was the process, through which the hacker accessed the data. According to the hacker itself, a leaked password from a former employee from Pays ApS allowed them to access the data unobserved. 
+
 The anonymous person told Politiken that they used artificial intelligence (AI) to create two computer programs to collect as well store the retrieved data. The programs contained more than 40,000 characters and were reviewed by two experts who concluded as well that it was written with AI. According to the hacker itself, the person doesn’t have advanced technical skills and even made a mistake in the AI-generated code resulting in not having data of people born in 1977.
 
 ## 3. What does AI change? 
@@ -32,7 +33,7 @@ While language translation options existed before, AI increases the speed and sc
 
 AI and the global treatment of it becomes its own instance. For example, if the European Union (EU) would create a new law within the EU AI Act that strictly forbids any AI model to create code that is used for hacking, then it could condemn this wave of hacking of people without technical skills. Nevertheless, this would most likely lead to the new problem of users searching loopholes of that rule and finding a way to get AI to write hacking code through other ways.
 
-Another problem that could arise would be the implementation of the law within AI companies. OpenAI and Anthropic as well as others are known to have a mind as well as an agenda of their own. Additionally, how would the technical implementation of the law look like? Would the EU-users have a different AI model? And what if users would use a VPN to access a different AI model? Additionally, users from outside of the EU could hack European companies with AI hacking code generated elsewhere?
+Another problem that could arise would be the implementation of the law within AI companies. OpenAI and Anthropic as well as others are known to have a mind as well as an agenda of their own. Additionally, how would the technical implementation of the law look like? Would the EU-users have a different AI model? And what if EU-users would use a VPN to access a different AI model? Additionally, Non-EU-users could hack European companies with AI generated hacking code from elsewhere?
 
 ### References
 
