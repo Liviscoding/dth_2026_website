@@ -258,7 +258,7 @@ body   { background:
 }
 
 .imageCredit {
-  font-size: 0.75rem; /* ca. 12px – deutlich kleiner als normaler Fließtext */
-  color: #666;        /* optional: etwas dezenteres Grau */
+  font-size: 0.75rem;
+  color: #666;       
   margin-top: 4px;
 }
