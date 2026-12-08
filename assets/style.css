@@ -227,7 +227,7 @@ main img {
   cursor: auto;
   transform: scale(1);
 }
-#page_one h1{ color: var(--light-blue); }
+#page_one h1{ color: var(--white); }
 
 #page_one h2 { color: var(--green); }
 
@@ -241,11 +241,11 @@ main img {
 
 #page_three h3 { color: var(--blue); }
 
-#page_four h1{ color: var(--light-blue); }
+#page_four h1{ color: var(--white); }
 
 #page_four h2 { color: var(--yellow); }
 
-#page_four h3 { color: var(--light-blue); }
+#page_four h3 { color: var(--white); }
 
 #totalCount {
   align-self: center;
@@ -259,6 +259,6 @@ body   { background:
 
 .imageCredit {
   font-size: 0.75 rem;
-  color: lightblue;       
+  color: black;       
   margin-top: 4px;
 }
